@@ -1,3 +1,5 @@
+[![License: MITCB-1.0](https://img.shields.io/badge/License-MITCB--1.0-red.svg)](https://github.com/RGuillimanXIII/mitcb/blob/main/LICENSE)
+
 # pyrena
 
 API wrapper for interacting with Arena QMS.
